@@ -1,1 +1,1 @@
-# version b from A
+# version A from B
